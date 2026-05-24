@@ -78,7 +78,7 @@ export default function App() {
   if (!onboardingDone) return <OnboardingWizard onComplete={handleOnboarding} />;
 
   return (
-    <div className="flex flex-col h-screen w-full bg-[#f3f3f3] text-[#242424] font-sans overflow-x-auto overflow-y-hidden select-none">
+    <div className="flex flex-col h-[100dvh] w-full bg-[#f3f3f3] text-[#242424] font-sans overflow-x-auto overflow-y-hidden select-none">
       {/* Top Bar */}
       <div className="h-12 bg-white border-b border-[#e5e5e5] flex items-center justify-between px-4 shadow-sm min-w-[1200px]">
         <div className="flex items-center gap-3">
@@ -111,7 +111,7 @@ export default function App() {
             </button>
             {isSidebarOpen && <span className="text-sm font-bold text-[#0078d4] px-2 whitespace-nowrap">Ak-TeleMatrix</span>}
           </div>
-          <div className="flex-1 overflow-y-auto py-2 px-2 space-y-0.5">
+          <div className="flex-1 overflow-y-auto py-2 px-2 pb-20 space-y-0.5">
             {SIDEBAR_ITEMS.map((item) => (
               <button
                 key={item.id}
