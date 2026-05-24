@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Bot, Users, MessageSquare, List, Play, Square, Settings, RefreshCw, CheckCircle2, XCircle, AlertTriangle, Plus, Trash2, Upload, Download, Eye, EyeOff, ChevronDown, ChevronUp, BarChart3, Clock } from 'lucide-react';
+import RepliesTrustManager from './RepliesTrustManager';
 
 /* =====================================================================
    RepliesTrust — شاشة الردود وبناء الثقة
@@ -12,7 +13,7 @@ import { Bot, Users, MessageSquare, List, Play, Square, Settings, RefreshCw, Che
    - إعدادات: تأخير 1-60 ثانية، دورات 1-10، وضع الخلط، إعادة تشغيل تلقائية
    ===================================================================== */
 
-type TabId = 'dashboard' | 'accounts' | 'names' | 'messages' | 'settings' | 'logs';
+type TabId = 'main_section' | 'dashboard' | 'accounts' | 'names' | 'messages' | 'settings' | 'logs';
 type RunStatus = 'idle' | 'running' | 'paused' | 'done' | 'error';
 
 interface TrustAccount { id: string; phone: string; apiId: string; apiHash: string; firstName: string; username: string; active: boolean; addedAt: string; }
@@ -199,6 +200,7 @@ export default function RepliesTrust() {
   const runProgress = totalOps > 0 ? Math.round(currentOp / totalOps * 100) : 0;
 
   const TABS: { id: TabId; label: string; icon: React.ReactNode; badge?: number }[] = [
+    { id: 'main_section', label: 'القسم الاساسي', icon: <Bot size={15} /> },
     { id: 'dashboard', label: 'لوحة التحكم', icon: <BarChart3 size={15} /> },
     { id: 'accounts', label: 'الحسابات', icon: <Users size={15} />, badge: accounts.length },
     { id: 'names', label: 'قائمة الأسماء', icon: <List size={15} />, badge: names.length },
@@ -266,6 +268,11 @@ export default function RepliesTrust() {
       </div>
 
       <div className="flex-1 overflow-y-auto">
+
+        {/* =========== MAIN SECTION =========== */}
+        {activeTab === 'main_section' && (
+          <RepliesTrustManager />
+        )}
 
         {/* =========== DASHBOARD =========== */}
         {activeTab === 'dashboard' && (
