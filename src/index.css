@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Segoe UI Variable", "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, "Helvetica Neue", sans-serif;
+  
+  --color-fluent-bg: #f3f3f3;
+  --color-fluent-panel: #ffffff;
+  --color-fluent-border: #e5e5e5;
+  --color-fluent-primary: #0078d4;
+  --color-fluent-primary-hover: #106ebe;
+  --color-fluent-text: #242424;
+  --color-fluent-text-muted: #616161;
+  --color-fluent-hover: #f3f2f1;
+  --color-fluent-active: #edebe9;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-fluent-bg);
+  color: var(--color-fluent-text);
+  overflow: hidden; /* Prevent body scroll, handle scrolling in panels */
+  direction: rtl; /* Arabic UI */
+}
+
+/* Custom Scrollbar for a modern look */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a1a1a1;
+}
+
+/* Toggle Switch Styles */
+.toggle-checkbox:checked {
+  right: 0;
+  border-color: var(--color-fluent-primary);
+}
+.toggle-checkbox:checked + .toggle-label {
+  background-color: var(--color-fluent-primary);
+}
+.toggle-checkbox {
+  right: 0;
+  z-index: 1;
+  border-color: #e5e5e5;
+  transition: all 0.3s;
+}
+.toggle-label {
+  width: 40px;
+  height: 20px;
+  background-color: #e5e5e5;
+  border-radius: 9999px;
+  transition: all 0.3s;
+}
+.toggle-circle {
+  width: 14px;
+  height: 14px;
+  background-color: white;
+  border-radius: 50%;
+  position: absolute;
+  top: 3px;
+  right: 3px;
+  transition: all 0.3s;
+}
+.toggle-checkbox:checked ~ .toggle-circle {
+  transform: translateX(-20px);
+}
