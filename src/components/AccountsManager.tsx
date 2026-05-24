@@ -551,14 +551,14 @@ export default function AccountsManager() {
                 <div className="p-4 font-semibold text-[#242424] border-b border-[#e5e5e5]">مركز إضافة الحسابات</div>
                 <div className="flex-1 py-2">
                   {[
-                    { id: 'single', label: '1️⃣ إضافة حساب فردي' },
-                    { id: 'bulk', label: '2️⃣ تسجيل الدخول الجماعي' },
-                    { id: 'sessions', label: '3️⃣ استيراد الجلسات' },
-                    { id: 'desktop', label: '4️⃣ استيراد من Telegram Desktop' },
-                    { id: 'files', label: '5️⃣ الاستيراد من ملفات (CSV / JSON)' },
-                    { id: 'check', label: '6️⃣ فحص الحسابات قبل الإدخال' },
-                    { id: 'settings', label: '7️⃣ إعدادات الاستيراد' },
-                    { id: 'logs', label: '8️⃣ سجل عمليات الاستيراد' },
+                    { id: 'single', label: '📱 إضافة حساب فردي' },
+                    { id: 'bulk', label: '📋 تسجيل الدخول الجماعي' },
+                    { id: 'sessions', label: '🔐 استيراد الجلسات' },
+                    { id: 'desktop', label: '💻 استيراد من Telegram Desktop' },
+                    { id: 'files', label: '📂 الاستيراد من ملفات (CSV / JSON)' },
+                    { id: 'check', label: '🔍 فحص الحسابات قبل الإدخال' },
+                    { id: 'settings', label: '⚙️ إعدادات الاستيراد' },
+                    { id: 'logs', label: '📊 سجل عمليات الاستيراد' },
                     { id: 'advanced_tech', label: '🧠 التقنيات المتقدمة' },
                   ].map(tab => (
                     <button
