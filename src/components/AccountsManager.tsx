@@ -596,7 +596,7 @@ export default function AccountsManager() {
                           <div className="space-y-3">
                             <div>
                               <label className="block text-xs text-[#616161] mb-1">رقم الهاتف</label>
-                              <input type="text" placeholder="+967XXXXXXXX" className="w-full px-2 py-1.5 text-sm border border-[#e5e5e5] rounded focus:outline-none focus:border-[#0078d4]" />
+                              <input type="text" placeholder="أدخل رقم الهاتف" className="w-full px-2 py-1.5 text-sm border border-[#e5e5e5] rounded focus:outline-none focus:border-[#0078d4]" />
                             </div>
                             <div>
                               <label className="block text-xs text-[#616161] mb-1">API ID</label>
@@ -665,10 +665,8 @@ export default function AccountsManager() {
                               <UploadCloud size={14} /> Upload Files
                             </button>
                             <div className="bg-white border border-[#e5e5e5] rounded p-2 text-xs text-[#616161] dir-ltr text-left h-16 overflow-y-auto">
-                              <div>session1.session</div>
-                              <div>session2.session</div>
+                              <div className="text-center mt-3">لم يتم رفع ملفات بعد</div>
                             </div>
-                            <p className="text-xs font-medium text-[#0078d4]">عدد الحسابات: 2</p>
                             <div className="flex flex-col gap-1">
                               <label className="flex items-center gap-2 cursor-pointer">
                                 <input type="checkbox" className="rounded border-[#e5e5e5] text-[#0078d4] focus:ring-[#0078d4]" />
@@ -705,7 +703,7 @@ export default function AccountsManager() {
                             </div>
                             <div>
                               <label className="block text-xs text-[#616161] mb-1">الحسابات المكتشفة</label>
-                              <p className="text-sm font-medium text-[#0078d4]">5 حسابات</p>
+                              <p className="text-sm font-medium text-[#616161]">لم يتم تحديد مجلد بعد</p>
                             </div>
                             <div className="flex flex-col gap-1">
                               <label className="flex items-center gap-2 cursor-pointer">
@@ -758,7 +756,7 @@ export default function AccountsManager() {
                             </div>
                             <div>
                               <label className="block text-xs text-[#616161] mb-1">عدد الحسابات</label>
-                              <p className="text-sm font-medium text-[#0078d4]">50</p>
+                              <p className="text-sm font-medium text-[#616161]">—</p>
                             </div>
                             <div className="flex flex-col gap-1">
                               <label className="flex items-center gap-2 cursor-pointer">
@@ -791,7 +789,7 @@ export default function AccountsManager() {
                             </div>
                             <div>
                               <label className="block text-xs text-[#616161] mb-1">عدد الحسابات المكتشفة</label>
-                              <p className="text-sm font-medium text-[#0078d4]">20</p>
+                              <p className="text-sm font-medium text-[#616161]">—</p>
                             </div>
                             <button onClick={() => setShowProgressModal(true)} className="w-full mt-2 py-1.5 bg-[#0078d4] text-white text-sm rounded hover:bg-[#106ebe] transition-colors font-medium">
                               استيراد الحسابات
@@ -1004,7 +1002,7 @@ export default function AccountsManager() {
                             </div>
                             <div>
                               <label className="block text-xs text-[#616161] mb-1">الحسابات المكتشفة</label>
-                              <p className="text-sm font-medium text-[#0078d4]">2</p>
+                              <p className="text-sm font-medium text-[#616161]">—</p>
                             </div>
                             <button onClick={() => setShowProgressModal(true)} className="w-full mt-2 py-1.5 bg-[#0078d4] text-white text-sm rounded hover:bg-[#106ebe] transition-colors font-medium">
                               استيراد
@@ -1096,7 +1094,7 @@ export default function AccountsManager() {
                             </div>
                             <div>
                               <label className="block text-xs text-[#616161] mb-1">عدد الحسابات</label>
-                              <p className="text-sm font-medium text-[#0078d4]">150</p>
+                              <p className="text-sm font-medium text-[#616161]">—</p>
                             </div>
                             <button onClick={() => setShowProgressModal(true)} className="w-full mt-2 py-1.5 bg-[#0078d4] text-white text-sm rounded hover:bg-[#106ebe] transition-colors font-medium">
                               استعادة الحسابات
@@ -1135,28 +1133,28 @@ export default function AccountsManager() {
                             <div>
                               <div className="flex justify-between text-xs mb-1">
                                 <span className="text-[#242424] font-medium">التقدم</span>
-                                <span className="text-[#0078d4] font-medium">40%</span>
+                                <span className="text-[#0078d4] font-medium">0%</span>
                               </div>
                               <div className="w-full bg-[#e5e5e5] rounded-full h-2">
-                                <div className="bg-[#0078d4] h-2 rounded-full" style={{ width: '40%' }}></div>
+                                <div className="bg-[#0078d4] h-2 rounded-full" style={{ width: '0%' }}></div>
                               </div>
                             </div>
                             <div className="grid grid-cols-2 gap-2 text-xs">
                               <div className="p-2 bg-white rounded border border-[#e5e5e5]">
                                 <span className="text-[#616161] block mb-1">Accounts</span>
-                                <span className="font-semibold text-[#242424]">300</span>
+                                <span className="font-semibold text-[#242424]">0</span>
                               </div>
                               <div className="p-2 bg-white rounded border border-[#e5e5e5]">
                                 <span className="text-[#616161] block mb-1">Processed</span>
-                                <span className="font-semibold text-[#0078d4]">120</span>
+                                <span className="font-semibold text-[#0078d4]">0</span>
                               </div>
                               <div className="p-2 bg-[#f3f9fd] rounded border border-[#b3d9ff]">
                                 <span className="text-[#616161] block mb-1">Success</span>
-                                <span className="font-semibold text-[#107c10]">110</span>
+                                <span className="font-semibold text-[#107c10]">0</span>
                               </div>
                               <div className="p-2 bg-[#fdf3f4] rounded border border-[#f4b9b8]">
                                 <span className="text-[#616161] block mb-1">Failed</span>
-                                <span className="font-semibold text-[#a4262c]">10</span>
+                                <span className="font-semibold text-[#a4262c]">0</span>
                               </div>
                             </div>
                           </div>
@@ -1182,7 +1180,7 @@ export default function AccountsManager() {
                       <div className="space-y-4">
                         <div>
                           <label className="block text-sm font-medium text-[#242424] mb-1">رقم الهاتف</label>
-                          <input type="text" placeholder="+967XXXXXXXX" className="w-full px-3 py-2 border border-[#e5e5e5] rounded-md focus:outline-none focus:border-[#0078d4]" />
+                          <input type="text" placeholder="أدخل رقم الهاتف" className="w-full px-3 py-2 border border-[#e5e5e5] rounded-md focus:outline-none focus:border-[#0078d4]" />
                         </div>
                         <div>
                           <label className="block text-sm font-medium text-[#242424] mb-1">API ID</label>
@@ -1253,7 +1251,7 @@ export default function AccountsManager() {
                         <UploadCloud size={16} />
                         استيراد من ملف
                       </button>
-                      <span className="text-sm font-medium text-[#0078d4]">عدد الحسابات المكتشفة: 4</span>
+                      <span className="text-sm font-medium text-[#616161]">أدخل الأرقام أعلاه لاكتشافها</span>
                     </div>
                     <div className="pt-4 border-t border-[#e5e5e5]">
                       <button 
@@ -1307,7 +1305,7 @@ export default function AccountsManager() {
                           <span className="text-sm text-[#242424]">تعيين بروكسي تلقائي</span>
                         </label>
                       </div>
-                      <span className="text-sm font-medium text-[#0078d4]">عدد الجلسات: 3</span>
+                      <span className="text-sm font-medium text-[#616161]">ارفع ملفات الجلسة لاكتشافها</span>
                     </div>
                     
                     <div className="pt-4 border-t border-[#e5e5e5]">
@@ -1345,7 +1343,7 @@ export default function AccountsManager() {
                           <span className="text-sm text-[#242424]">فحص الحسابات بعد التحويل</span>
                         </label>
                       </div>
-                      <span className="text-sm font-medium text-[#0078d4]">عدد الحسابات المكتشفة: 5</span>
+                      <span className="text-sm font-medium text-[#616161]">حدد مجلد tdata لاكتشاف الحسابات</span>
                     </div>
                     
                     <div className="pt-4 border-t border-[#e5e5e5]">
@@ -1410,25 +1408,12 @@ export default function AccountsManager() {
                         </thead>
                         <tbody className="divide-y divide-[#e5e5e5]">
                           <tr>
-                            <td className="px-4 py-3 text-sm text-[#242424] dir-ltr text-right">+123456789</td>
-                            <td className="px-4 py-3 text-sm text-[#107c10] flex items-center gap-1"><CheckCircle size={16}/> صالح</td>
-                          </tr>
-                          <tr>
-                            <td className="px-4 py-3 text-sm text-[#242424] dir-ltr text-right">+123456780</td>
-                            <td className="px-4 py-3 text-sm text-[#d83b01] flex items-center gap-1"><ShieldAlert size={16}/> محدود</td>
-                          </tr>
-                          <tr>
-                            <td className="px-4 py-3 text-sm text-[#242424] dir-ltr text-right">+123456781</td>
-                            <td className="px-4 py-3 text-sm text-[#a4262c] flex items-center gap-1"><X size={16}/> محظور</td>
+                            <td colSpan={2} className="px-4 py-8 text-center text-sm text-[#616161]">
+                              لا توجد حسابات للفحص. أضف حسابات أولاً ثم ابدأ الفحص.
+                            </td>
                           </tr>
                         </tbody>
                       </table>
-                    </div>
-                    
-                    <div className="flex gap-4 text-sm font-medium">
-                      <span className="text-[#107c10]">الحسابات الصالحة: 1</span>
-                      <span className="text-[#d83b01]">الحسابات المحدودة: 1</span>
-                      <span className="text-[#a4262c]">الحسابات المحظورة: 1</span>
                     </div>
                     
                     <div className="pt-4 border-t border-[#e5e5e5]">
@@ -1499,21 +1484,8 @@ export default function AccountsManager() {
                         </thead>
                         <tbody className="divide-y divide-[#e5e5e5]">
                           <tr>
-                            <td className="px-4 py-3 text-sm text-[#242424]">2026-03-11</td>
-                            <td className="px-4 py-3 text-sm text-[#242424]">120</td>
-                            <td className="px-4 py-3 text-sm text-[#107c10]">نجاح</td>
-                            <td className="px-4 py-3 text-sm text-[#242424]">Admin</td>
-                            <td className="px-4 py-3 text-sm text-left">
-                              <button onClick={() => setShowResultsModal(true)} className="text-[#0078d4] hover:underline">عرض التفاصيل</button>
-                            </td>
-                          </tr>
-                          <tr>
-                            <td className="px-4 py-3 text-sm text-[#242424]">2026-03-10</td>
-                            <td className="px-4 py-3 text-sm text-[#242424]">80</td>
-                            <td className="px-4 py-3 text-sm text-[#d83b01]">فشل جزئي</td>
-                            <td className="px-4 py-3 text-sm text-[#242424]">Admin</td>
-                            <td className="px-4 py-3 text-sm text-left">
-                              <button onClick={() => setShowResultsModal(true)} className="text-[#0078d4] hover:underline">عرض التفاصيل</button>
+                            <td colSpan={5} className="px-4 py-8 text-center text-sm text-[#616161]">
+                              لا توجد سجلات استيراد بعد
                             </td>
                           </tr>
                         </tbody>
@@ -1597,11 +1569,11 @@ export default function AccountsManager() {
                     </div>
                     <div className="p-3 bg-[#f9f9f9] rounded-md border border-[#e5e5e5]">
                       <p className="text-xs text-[#616161] mb-1">معرف المستخدم (User ID)</p>
-                      <p className="text-sm font-medium text-[#242424] font-mono">1234567890</p>
+                      <p className="text-sm font-medium text-[#242424] font-mono">—</p>
                     </div>
                     <div className="p-3 bg-[#f9f9f9] rounded-md border border-[#e5e5e5]">
                       <p className="text-xs text-[#616161] mb-1">تاريخ إنشاء الحساب</p>
-                      <p className="text-sm font-medium text-[#242424]">2023-01-15</p>
+                      <p className="text-sm font-medium text-[#242424]">—</p>
                     </div>
                     <div className="p-3 bg-[#f9f9f9] rounded-md border border-[#e5e5e5]">
                       <p className="text-xs text-[#616161] mb-1">تاريخ آخر ظهور</p>
@@ -1618,19 +1590,19 @@ export default function AccountsManager() {
                     <span className="text-sm text-[#616161]">المجموعات المشترك فيها</span>
                   </div>
                   <div className="p-4 bg-white rounded-lg border border-[#e5e5e5] shadow-sm flex flex-col items-center justify-center text-center">
-                    <span className="text-3xl font-semibold text-[#0078d4] mb-1">12</span>
+                    <span className="text-3xl font-semibold text-[#0078d4] mb-1">—</span>
                     <span className="text-sm text-[#616161]">القنوات المشترك فيها</span>
                   </div>
                   <div className="p-4 bg-white rounded-lg border border-[#e5e5e5] shadow-sm flex flex-col items-center justify-center text-center">
-                    <span className="text-3xl font-semibold text-[#0078d4] mb-1">45</span>
+                    <span className="text-3xl font-semibold text-[#0078d4] mb-1">—</span>
                     <span className="text-sm text-[#616161]">جهات الاتصال</span>
                   </div>
                   <div className="p-4 bg-white rounded-lg border border-[#e5e5e5] shadow-sm flex flex-col items-center justify-center text-center">
-                    <span className="text-3xl font-semibold text-[#0078d4] mb-1">1,204</span>
+                    <span className="text-3xl font-semibold text-[#0078d4] mb-1">—</span>
                     <span className="text-sm text-[#616161]">الرسائل المرسلة</span>
                   </div>
                   <div className="p-4 bg-white rounded-lg border border-[#e5e5e5] shadow-sm flex flex-col items-center justify-center text-center">
-                    <span className="text-3xl font-semibold text-[#0078d4] mb-1">8</span>
+                    <span className="text-3xl font-semibold text-[#0078d4] mb-1">—</span>
                     <span className="text-sm text-[#616161]">عمليات النقل</span>
                   </div>
                   <div className="p-4 bg-white rounded-lg border border-[#e5e5e5] shadow-sm flex flex-col items-center justify-center text-center">
@@ -1701,8 +1673,7 @@ export default function AccountsManager() {
               </button>
             </div>
             <div className="p-6 space-y-4 text-right" dir="rtl">
-              <p className="text-sm text-[#242424]">تم إرسال كود إلى الرقم</p>
-              <p className="text-lg font-medium text-[#0078d4] dir-ltr text-right">+967XXXXXXXX</p>
+              <p className="text-sm text-[#242424]">تم إرسال كود إلى الرقم المدخل</p>
               
               <div>
                 <label className="block text-sm font-medium text-[#242424] mb-2">كود التحقق</label>
@@ -1781,14 +1752,11 @@ export default function AccountsManager() {
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-[#e5e5e5]">
-                    {['+123456789', '+123456780', '+123456781', '+123456782'].map((phone, idx) => (
-                      <tr key={idx}>
-                        <td className="px-4 py-3 text-sm text-[#242424] dir-ltr text-right">{phone}</td>
-                        <td className="px-4 py-3 text-sm">
-                          <input type="text" placeholder="_____" className="w-24 px-2 py-1 border border-[#e5e5e5] rounded text-center focus:outline-none focus:border-[#0078d4]" />
-                        </td>
-                      </tr>
-                    ))}
+                    <tr>
+                      <td colSpan={2} className="px-4 py-8 text-center text-sm text-[#616161]">
+                        لا توجد حسابات في الانتظار
+                      </td>
+                    </tr>
                   </tbody>
                 </table>
               </div>
@@ -1823,29 +1791,29 @@ export default function AccountsManager() {
               <div>
                 <div className="flex justify-between text-sm mb-2">
                   <span className="text-[#242424] font-medium">التقدم</span>
-                  <span className="text-[#0078d4] font-medium">40%</span>
+                  <span className="text-[#0078d4] font-medium">0%</span>
                 </div>
                 <div className="w-full bg-[#e5e5e5] rounded-full h-2.5">
-                  <div className="bg-[#0078d4] h-2.5 rounded-full" style={{ width: '40%' }}></div>
+                  <div className="bg-[#0078d4] h-2.5 rounded-full" style={{ width: '0%' }}></div>
                 </div>
               </div>
               
               <div className="grid grid-cols-2 gap-4 text-sm">
                 <div className="p-3 bg-[#f9f9f9] rounded border border-[#e5e5e5]">
                   <span className="text-[#616161] block mb-1">Accounts</span>
-                  <span className="font-semibold text-[#242424]">300</span>
+                  <span className="font-semibold text-[#242424]">0</span>
                 </div>
                 <div className="p-3 bg-[#f9f9f9] rounded border border-[#e5e5e5]">
                   <span className="text-[#616161] block mb-1">Processed</span>
-                  <span className="font-semibold text-[#0078d4]">120</span>
+                  <span className="font-semibold text-[#0078d4]">0</span>
                 </div>
                 <div className="p-3 bg-[#f3f9fd] rounded border border-[#b3d9ff]">
                   <span className="text-[#616161] block mb-1">Success</span>
-                  <span className="font-semibold text-[#107c10]">110</span>
+                  <span className="font-semibold text-[#107c10]">0</span>
                 </div>
                 <div className="p-3 bg-[#fdf3f4] rounded border border-[#f4b9b8]">
                   <span className="text-[#616161] block mb-1">Failed</span>
-                  <span className="font-semibold text-[#a4262c]">10</span>
+                  <span className="font-semibold text-[#a4262c]">0</span>
                 </div>
               </div>
               
@@ -1878,35 +1846,24 @@ export default function AccountsManager() {
             <div className="p-6 space-y-6 text-right" dir="rtl">
               <div className="flex gap-4 text-center">
                 <div className="flex-1 p-4 bg-[#f9f9f9] rounded-lg border border-[#e5e5e5]">
-                  <span className="block text-2xl font-bold text-[#242424] mb-1">300</span>
+                  <span className="block text-2xl font-bold text-[#242424] mb-1">0</span>
                   <span className="text-sm text-[#616161]">إجمالي الحسابات</span>
                 </div>
                 <div className="flex-1 p-4 bg-[#f3f9fd] rounded-lg border border-[#b3d9ff]">
-                  <span className="block text-2xl font-bold text-[#107c10] mb-1">280</span>
+                  <span className="block text-2xl font-bold text-[#107c10] mb-1">0</span>
                   <span className="text-sm text-[#616161]">تمت الإضافة</span>
                 </div>
                 <div className="flex-1 p-4 bg-[#fdf3f4] rounded-lg border border-[#f4b9b8]">
-                  <span className="block text-2xl font-bold text-[#a4262c] mb-1">20</span>
+                  <span className="block text-2xl font-bold text-[#a4262c] mb-1">0</span>
                   <span className="text-sm text-[#616161]">فشل</span>
                 </div>
               </div>
               
               <div>
                 <h4 className="font-medium text-[#242424] mb-3">الأسباب</h4>
-                <ul className="space-y-2 text-sm text-[#616161] dir-ltr text-right bg-[#f9f9f9] p-4 rounded border border-[#e5e5e5]">
-                  <li className="flex items-center justify-between">
-                    <span>Invalid session</span>
-                    <span className="bg-[#e5e5e5] px-2 py-0.5 rounded text-xs">12</span>
-                  </li>
-                  <li className="flex items-center justify-between">
-                    <span>Banned account</span>
-                    <span className="bg-[#e5e5e5] px-2 py-0.5 rounded text-xs">5</span>
-                  </li>
-                  <li className="flex items-center justify-between">
-                    <span>Login error</span>
-                    <span className="bg-[#e5e5e5] px-2 py-0.5 rounded text-xs">3</span>
-                  </li>
-                </ul>
+                <div className="text-sm text-[#616161] bg-[#f9f9f9] p-4 rounded border border-[#e5e5e5] text-center">
+                  لا توجد بيانات بعد
+                </div>
               </div>
               
               <div className="pt-4 mt-2">
