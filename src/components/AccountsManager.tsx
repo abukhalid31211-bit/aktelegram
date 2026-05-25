@@ -592,7 +592,7 @@ export default function AccountsManager() {
                       <div className="grid grid-cols-4 gap-4">
                         {/* 1️⃣ Phone Login */}
                         <div className="text-right w-full p-4 bg-[#f9f9f9] border border-[#e5e5e5] rounded-lg">
-                          <h5 className="font-bold text-[#242424] mb-4">1️⃣ إضافة حساب عبر الهاتف</h5>
+                          <h5 className="font-bold text-[#242424] mb-4">📱 إضافة حساب عبر الهاتف</h5>
                           <div className="space-y-3">
                             <div>
                               <label className="block text-xs text-[#616161] mb-1">رقم الهاتف</label>
@@ -642,7 +642,7 @@ export default function AccountsManager() {
 
                         {/* 2️⃣ Session Files */}
                         <div className="text-right w-full p-4 bg-[#f9f9f9] border border-[#e5e5e5] rounded-lg">
-                          <h5 className="font-bold text-[#242424] mb-4">2️⃣ استيراد الجلسات</h5>
+                          <h5 className="font-bold text-[#242424] mb-4">🔐 استيراد الجلسات</h5>
                           <div className="space-y-3">
                             <div>
                               <label className="block text-xs text-[#616161] mb-2">طريقة الاستيراد</label>
@@ -689,7 +689,7 @@ export default function AccountsManager() {
 
                         {/* 3️⃣ Telegram Desktop Import */}
                         <div className="text-right w-full p-4 bg-[#f9f9f9] border border-[#e5e5e5] rounded-lg">
-                          <h5 className="font-bold text-[#242424] mb-4">3️⃣ استيراد من Telegram Desktop</h5>
+                          <h5 className="font-bold text-[#242424] mb-4">💻 استيراد من Telegram Desktop</h5>
                           <div className="space-y-3">
                             <label className="block text-xs text-[#616161]">حدد مجلد tdata</label>
                             <button className="w-full py-1.5 border border-[#e5e5e5] bg-white text-sm rounded hover:bg-[#f3f3f3] transition-colors flex items-center justify-center gap-2">
@@ -723,7 +723,7 @@ export default function AccountsManager() {
 
                         {/* 4️⃣ QR Login */}
                         <div className="text-right w-full p-4 bg-[#f9f9f9] border border-[#e5e5e5] rounded-lg">
-                          <h5 className="font-bold text-[#242424] mb-4">4️⃣ تسجيل الدخول عبر QR</h5>
+                          <h5 className="font-bold text-[#242424] mb-4">📲 تسجيل الدخول عبر QR</h5>
                           <div className="space-y-3 flex flex-col items-center">
                             <p className="text-xs text-[#616161] text-center w-full">امسح الكود باستخدام Telegram</p>
                             <div className="w-32 h-32 bg-white border-2 border-dashed border-[#e5e5e5] rounded flex items-center justify-center">
@@ -745,7 +745,7 @@ export default function AccountsManager() {
 
                         {/* 5️⃣ CSV Import */}
                         <div className="text-right w-full p-4 bg-[#f9f9f9] border border-[#e5e5e5] rounded-lg">
-                          <h5 className="font-bold text-[#242424] mb-4">5️⃣ استيراد CSV</h5>
+                          <h5 className="font-bold text-[#242424] mb-4">📊 استيراد CSV</h5>
                           <div className="space-y-3">
                             <button className="w-full py-1.5 border border-[#e5e5e5] bg-white text-sm rounded hover:bg-[#f3f3f3] transition-colors flex items-center justify-center gap-2">
                               <UploadCloud size={14} /> Upload CSV
@@ -776,7 +776,7 @@ export default function AccountsManager() {
 
                         {/* 6️⃣ JSON Import */}
                         <div className="text-right w-full p-4 bg-[#f9f9f9] border border-[#e5e5e5] rounded-lg">
-                          <h5 className="font-bold text-[#242424] mb-4">6️⃣ استيراد JSON</h5>
+                          <h5 className="font-bold text-[#242424] mb-4">📄 استيراد JSON</h5>
                           <div className="space-y-3">
                             <button className="w-full py-1.5 border border-[#e5e5e5] bg-white text-sm rounded hover:bg-[#f3f3f3] transition-colors flex items-center justify-center gap-2">
                               <FileJson size={14} /> Upload JSON
@@ -799,7 +799,7 @@ export default function AccountsManager() {
 
                         {/* 7️⃣ Import from Tools */}
                         <div className="text-right w-full p-4 bg-[#f9f9f9] border border-[#e5e5e5] rounded-lg">
-                          <h5 className="font-bold text-[#242424] mb-4">7️⃣ استيراد من أدوات أخرى</h5>
+                          <h5 className="font-bold text-[#242424] mb-4">🔧 استيراد من أدوات أخرى</h5>
                           <div className="space-y-3">
                             <div>
                               <label className="block text-xs text-[#616161] mb-1">الأداة</label>
@@ -832,7 +832,7 @@ export default function AccountsManager() {
 
                         {/* 8️⃣ Bot Authorization */}
                         <div className="text-right w-full p-4 bg-[#f9f9f9] border border-[#e5e5e5] rounded-lg">
-                          <h5 className="font-bold text-[#242424] mb-4">8️⃣ إضافة حساب عبر Bot API</h5>
+                          <h5 className="font-bold text-[#242424] mb-4">🤖 إضافة حساب عبر Bot API</h5>
                           <div className="space-y-3">
                             <div>
                               <label className="block text-xs text-[#616161] mb-1">Bot Token</label>
@@ -850,7 +850,7 @@ export default function AccountsManager() {
 
                         {/* 9️⃣ Database Import */}
                         <div className="text-right w-full p-4 bg-[#f9f9f9] border border-[#e5e5e5] rounded-lg">
-                          <h5 className="font-bold text-[#242424] mb-4">9️⃣ استيراد من قاعدة بيانات</h5>
+                          <h5 className="font-bold text-[#242424] mb-4">🗄️ استيراد من قاعدة بيانات</h5>
                           <div className="space-y-3">
                             <div>
                               <label className="block text-xs text-[#616161] mb-1">Database Type</label>
@@ -889,7 +889,7 @@ export default function AccountsManager() {
 
                         {/* 🔟 Folder Import */}
                         <div className="text-right w-full p-4 bg-[#f9f9f9] border border-[#e5e5e5] rounded-lg">
-                          <h5 className="font-bold text-[#242424] mb-4">🔟 استيراد مجلد جلسات</h5>
+                          <h5 className="font-bold text-[#242424] mb-4">📁 استيراد مجلد جلسات</h5>
                           <div className="space-y-3">
                             <button className="w-full py-1.5 border border-[#e5e5e5] bg-white text-sm rounded hover:bg-[#f3f3f3] transition-colors flex items-center justify-center gap-2">
                               <UploadCloud size={14} /> Select Folder
@@ -899,7 +899,7 @@ export default function AccountsManager() {
                             </div>
                             <div>
                               <label className="block text-xs text-[#616161] mb-1">تم العثور على</label>
-                              <p className="text-sm font-medium text-[#0078d4]">125 جلسة</p>
+                              <p className="text-sm font-medium text-[#616161]">—</p>
                             </div>
                             <div className="flex flex-col gap-1">
                               <label className="flex items-center gap-2 cursor-pointer">
@@ -919,7 +919,7 @@ export default function AccountsManager() {
 
                         {/* 11️⃣ API Import */}
                         <div className="text-right w-full p-4 bg-[#f9f9f9] border border-[#e5e5e5] rounded-lg">
-                          <h5 className="font-bold text-[#242424] mb-4">11️⃣ API Import</h5>
+                          <h5 className="font-bold text-[#242424] mb-4">⚡ API Import</h5>
                           <div className="space-y-3">
                             <div>
                               <label className="block text-xs text-[#616161] mb-1">Endpoint</label>
@@ -952,7 +952,7 @@ export default function AccountsManager() {
 
                         {/* 12️⃣ Remote Worker Import */}
                         <div className="text-right w-full p-4 bg-[#f9f9f9] border border-[#e5e5e5] rounded-lg">
-                          <h5 className="font-bold text-[#242424] mb-4">12️⃣ Remote Worker Import</h5>
+                          <h5 className="font-bold text-[#242424] mb-4">🖥️ Remote Worker Import</h5>
                           <div className="space-y-3">
                             <div>
                               <label className="block text-xs text-[#616161] mb-1">Worker Address</label>
@@ -966,7 +966,7 @@ export default function AccountsManager() {
                             </div>
                             <div>
                               <label className="block text-xs text-[#616161] mb-1">الحسابات المتاحة</label>
-                              <p className="text-sm font-medium text-[#0078d4]">120</p>
+                              <p className="text-sm font-medium text-[#616161]">—</p>
                             </div>
                             <button onClick={() => setShowProgressModal(true)} className="w-full mt-2 py-1.5 bg-[#0078d4] text-white text-sm rounded hover:bg-[#106ebe] transition-colors font-medium">
                               استيراد الحسابات
@@ -976,7 +976,7 @@ export default function AccountsManager() {
 
                         {/* 13️⃣ Browser Login */}
                         <div className="text-right w-full p-4 bg-[#f9f9f9] border border-[#e5e5e5] rounded-lg">
-                          <h5 className="font-bold text-[#242424] mb-4">13️⃣ Telegram Web Login</h5>
+                          <h5 className="font-bold text-[#242424] mb-4">🌐 Telegram Web Login</h5>
                           <div className="space-y-4 flex flex-col items-center justify-center h-full pb-4">
                             <button className="w-full py-2 border border-[#0078d4] text-[#0078d4] bg-white text-sm rounded hover:bg-[#f3f9fd] transition-colors font-medium flex items-center justify-center gap-2">
                               <Search size={16} /> فتح المتصفح
@@ -988,7 +988,7 @@ export default function AccountsManager() {
 
                         {/* 14️⃣ Mobile Import */}
                         <div className="text-right w-full p-4 bg-[#f9f9f9] border border-[#e5e5e5] rounded-lg">
-                          <h5 className="font-bold text-[#242424] mb-4">14️⃣ Mobile Import</h5>
+                          <h5 className="font-bold text-[#242424] mb-4">🤳 Mobile Import</h5>
                           <div className="space-y-3">
                             <div className="flex justify-between items-center">
                               <label className="block text-xs text-[#616161]">Device Connected</label>
@@ -1012,7 +1012,7 @@ export default function AccountsManager() {
 
                         {/* 15️⃣ Authorization Link */}
                         <div className="text-right w-full p-4 bg-[#f9f9f9] border border-[#e5e5e5] rounded-lg">
-                          <h5 className="font-bold text-[#242424] mb-4">15️⃣ Authorization Link Login</h5>
+                          <h5 className="font-bold text-[#242424] mb-4">🔗 Authorization Link Login</h5>
                           <div className="space-y-4">
                             <div>
                               <label className="block text-xs text-[#616161] mb-1">الرابط</label>
@@ -1029,12 +1029,11 @@ export default function AccountsManager() {
 
                         {/* 16️⃣ Auto Login */}
                         <div className="text-right w-full p-4 bg-[#f9f9f9] border border-[#e5e5e5] rounded-lg">
-                          <h5 className="font-bold text-[#242424] mb-4">16️⃣ Auto Login</h5>
+                          <h5 className="font-bold text-[#242424] mb-4">⚙️ Auto Login</h5>
                           <div className="space-y-3">
                             <label className="block text-xs text-[#616161]">Upload Phone List</label>
-                            <div className="bg-white border border-[#e5e5e5] rounded p-2 text-xs text-[#616161] dir-ltr text-left font-mono h-16 overflow-y-auto">
-                              <div>+123456789</div>
-                              <div>+123456780</div>
+                            <div className="bg-white border border-[#e5e5e5] rounded p-2 text-xs text-[#616161] dir-ltr text-left font-mono h-16 overflow-y-auto flex items-center justify-center">
+                              <span>ارفع ملف الأرقام هنا</span>
                             </div>
                             <div className="flex flex-col gap-1">
                               <label className="flex items-center gap-2 cursor-pointer">
@@ -1054,7 +1053,7 @@ export default function AccountsManager() {
 
                         {/* 17️⃣ Device Emulation */}
                         <div className="text-right w-full p-4 bg-[#f9f9f9] border border-[#e5e5e5] rounded-lg">
-                          <h5 className="font-bold text-[#242424] mb-4">17️⃣ Device Emulation Login</h5>
+                          <h5 className="font-bold text-[#242424] mb-4">📟 Device Emulation Login</h5>
                           <div className="space-y-3">
                             <div>
                               <label className="block text-xs text-[#616161] mb-1">Device Type</label>
@@ -1084,7 +1083,7 @@ export default function AccountsManager() {
 
                         {/* 18️⃣ Backup Restore */}
                         <div className="text-right w-full p-4 bg-[#f9f9f9] border border-[#e5e5e5] rounded-lg">
-                          <h5 className="font-bold text-[#242424] mb-4">18️⃣ Restore Backup</h5>
+                          <h5 className="font-bold text-[#242424] mb-4">♻️ Restore Backup</h5>
                           <div className="space-y-3">
                             <button className="w-full py-1.5 border border-[#e5e5e5] bg-white text-sm rounded hover:bg-[#f3f3f3] transition-colors flex items-center justify-center gap-2">
                               <UploadCloud size={14} /> Upload Backup
@@ -1104,7 +1103,7 @@ export default function AccountsManager() {
 
                         {/* 19️⃣ Cloud Import */}
                         <div className="text-right w-full p-4 bg-[#f9f9f9] border border-[#e5e5e5] rounded-lg">
-                          <h5 className="font-bold text-[#242424] mb-4">19️⃣ Cloud Import</h5>
+                          <h5 className="font-bold text-[#242424] mb-4">☁️ Cloud Import</h5>
                           <div className="space-y-3">
                             <div>
                               <label className="block text-xs text-[#616161] mb-1">Source</label>
@@ -1128,7 +1127,7 @@ export default function AccountsManager() {
 
                         {/* 20️⃣ Import Progress */}
                         <div className="text-right w-full p-4 bg-[#f9f9f9] border border-[#e5e5e5] rounded-lg">
-                          <h5 className="font-bold text-[#242424] mb-4">20️⃣ Import Progress</h5>
+                          <h5 className="font-bold text-[#242424] mb-4">📈 Import Progress</h5>
                           <div className="space-y-4">
                             <div>
                               <div className="flex justify-between text-xs mb-1">
