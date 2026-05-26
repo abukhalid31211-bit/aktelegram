@@ -21,8 +21,12 @@ import {
   Trash2,
   Plus,
   Upload,
-  Printer
+  Printer,
+  Zap,
+  BarChart2,
+  Target
 } from 'lucide-react';
+import SectionHeader from './SectionHeader';
 
 export default function TransferMembers() {
   const [activeTab, setActiveTab] = useState<'transfer' | 'lists'>('transfer');
@@ -126,12 +130,31 @@ export default function TransferMembers() {
 
   return (
     <div className="flex flex-col h-full bg-white rounded-lg shadow-sm border border-[#e5e5e5] overflow-hidden">
-      {/* Header */}
-      <div className="px-6 py-4 border-b border-[#e5e5e5] flex justify-between items-center bg-[#f9f9f9]">
-        <div>
-          <h1 className="text-2xl font-semibold text-[#242424]">نقل الأعضاء</h1>
-          <p className="text-sm text-[#616161] mt-1">نقل الأعضاء بين المجموعات بأمان وكفاءة عالية</p>
-        </div>
+      {/* Enhanced Section Header */}
+      <SectionHeader
+        sectionId="transfer"
+        title="نقل الأعضاء"
+        description="نقل الأعضاء بين المجموعات بأمان وكفاءة عالية مع تتبع مباشر للتقدم"
+        icon={<ArrowRightLeft size={24} />}
+        badge={{ text: 'Safe Transfer', type: 'success' }}
+        actions={[
+          {
+            label: 'تقرير النقل',
+            icon: <BarChart2 size={16} />,
+            onClick: () => alert('جاري إنشاء التقرير...'),
+            variant: 'ghost'
+          },
+          {
+            label: 'بدء النقل',
+            icon: <Zap size={16} />,
+            onClick: handleStartTransfer,
+            variant: 'primary'
+          }
+        ]}
+      />
+
+      {/* Header Tabs */}
+      <div className="px-6 py-3 bg-[#f9f9f9] border-b border-[#e5e5e5] flex justify-end items-center">
         <div className="flex bg-white rounded-md border border-[#c1c1c1] p-1">
           <button 
             onClick={() => setActiveTab('transfer')}
@@ -375,7 +398,7 @@ export default function TransferMembers() {
                       </select>
                     </div>
                     <div className="space-y-2">
-                      <label className="text-xs font-medium text-[#616161]">نوع الحساب</label>
+                      <label className="text-xs font-medium text-[#616161]">نوع ال��ساب</label>
                       <select className="w-full px-3 py-1.5 bg-white border border-[#c1c1c1] rounded-md text-sm focus:outline-none focus:border-[#0078d4]">
                         <option>الكل</option>
                         <option>حقيقي</option>

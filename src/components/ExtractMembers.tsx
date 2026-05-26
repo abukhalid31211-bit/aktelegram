@@ -14,8 +14,12 @@ import {
   AlertCircle,
   Loader2,
   FileSpreadsheet,
-  FileJson
+  FileJson,
+  Zap,
+  BarChart2,
+  Target
 } from 'lucide-react';
+import SectionHeader from './SectionHeader';
 
 export default function ExtractMembers() {
   const [activeTab, setActiveTab] = useState<'group' | 'discussion' | 'phone' | 'id'>('group');
@@ -81,11 +85,28 @@ export default function ExtractMembers() {
 
   return (
     <div className="flex flex-col h-full bg-white rounded-lg shadow-sm border border-[#e5e5e5] overflow-hidden">
-      {/* Header */}
-      <div className="px-6 py-4 border-b border-[#e5e5e5]">
-        <h1 className="text-2xl font-semibold text-[#242424]">إستخراج الأعضاء</h1>
-        <p className="text-sm text-[#616161] mt-1">استخراج قائمة الأعضاء من المجموعات، المناقشات، الأرقام، أو المعرفات</p>
-      </div>
+      {/* Enhanced Section Header */}
+      <SectionHeader
+        sectionId="extract"
+        title="إستخراج الأعضاء"
+        description="استخراج قائمة الأعضاء من المجموعات، المناقشات، الأرقام، أو المعرفات بدقة عالية"
+        icon={<Download size={24} />}
+        badge={{ text: 'Smart Extract', type: 'info' }}
+        actions={[
+          {
+            label: 'تصدير سريع',
+            icon: <FileSpreadsheet size={16} />,
+            onClick: () => handleExport('csv'),
+            variant: 'ghost'
+          },
+          {
+            label: 'بدء الاستخراج',
+            icon: <Zap size={16} />,
+            onClick: handleStartExtraction,
+            variant: 'primary'
+          }
+        ]}
+      />
 
       <div className="flex flex-1 overflow-hidden">
         {/* Left Panel: Controls */}

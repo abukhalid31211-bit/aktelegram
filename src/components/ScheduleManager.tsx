@@ -19,8 +19,12 @@ import {
   Save,
   CheckCircle2,
   AlertCircle,
-  Clock
+  Clock,
+  Zap,
+  BarChart2,
+  Timer
 } from 'lucide-react';
+import SectionHeader from './SectionHeader';
 
 export default function ScheduleManager() {
   const [tasks, setTasks] = useState<any[]>(() => {
@@ -134,11 +138,28 @@ export default function ScheduleManager() {
 
   return (
     <div className="flex flex-col h-full bg-white rounded-lg shadow-sm border border-[#e5e5e5] overflow-hidden">
-      {/* Header */}
-      <div className="px-6 py-4 border-b border-[#e5e5e5] bg-[#f9f9f9]">
-        <h1 className="text-2xl font-semibold text-[#242424]">الجدولة والتشغيل الآلي</h1>
-        <p className="text-sm text-[#616161] mt-1">تشغيل المهام تلقائياً حسب الخطط الزمنية المعقدة</p>
-      </div>
+      {/* Enhanced Section Header */}
+      <SectionHeader
+        sectionId="schedule"
+        title="الجدولة والتشغيل الآلي"
+        description="تشغيل المهام تلقائياً حسب الخطط الزمنية المعقدة - أتمتة كاملة للعمليات"
+        icon={<CalendarClock size={24} />}
+        badge={{ text: 'Auto Pilot', type: 'premium' }}
+        actions={[
+          {
+            label: 'سجل المهام',
+            icon: <History size={16} />,
+            onClick: () => alert('عرض سجل المهام...'),
+            variant: 'ghost'
+          },
+          {
+            label: 'مهمة جديدة',
+            icon: <Plus size={16} />,
+            onClick: handleOpenModal,
+            variant: 'primary'
+          }
+        ]}
+      />
 
       {/* Toolbar */}
       <div className="px-5 py-3 bg-white border-b border-[#e5e5e5] flex flex-wrap gap-2 items-center">

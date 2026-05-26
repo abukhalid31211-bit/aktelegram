@@ -25,8 +25,12 @@ import {
   BarChart2,
   User,
   ChevronLeft,
-  ChevronRight
+  ChevronRight,
+  Users,
+  Shield,
+  Zap
 } from 'lucide-react';
+import SectionHeader from './SectionHeader';
 
 export default function AccountsManager() {
   const [accounts, setAccounts] = useState<any[]>(() => {
@@ -131,11 +135,28 @@ export default function AccountsManager() {
 
   return (
     <div className="flex flex-col h-full bg-white rounded-lg shadow-sm border border-[#e5e5e5] overflow-hidden">
-      {/* Header */}
-      <div className="px-6 py-4 border-b border-[#e5e5e5]">
-        <h1 className="text-2xl font-semibold text-[#242424]">إدارة الحسابات</h1>
-        <p className="text-sm text-[#616161] mt-1">جميع حسابات تيليجرام المضافة إلى النظام</p>
-      </div>
+      {/* Enhanced Section Header */}
+      <SectionHeader
+        sectionId="accounts"
+        title="إدارة الحسابات"
+        description="جميع حسابات تيليجرام المضافة إلى النظام - تحكم كامل وإدارة احترافية"
+        icon={<Users size={24} />}
+        badge={{ text: 'Enterprise Ready', type: 'premium' }}
+        actions={[
+          {
+            label: 'فحص سريع',
+            icon: <Zap size={16} />,
+            onClick: () => alert('جاري فحص جميع الحسابات...'),
+            variant: 'ghost'
+          },
+          {
+            label: 'تقرير الحسابات',
+            icon: <BarChart2 size={16} />,
+            onClick: () => alert('جاري إنشاء التقرير...'),
+            variant: 'secondary'
+          }
+        ]}
+      />
 
       {/* Toolbar */}
       <div className="px-5 py-3 bg-[#f9f9f9] border-b border-[#e5e5e5] flex flex-wrap gap-2 items-center">

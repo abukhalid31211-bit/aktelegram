@@ -16,12 +16,16 @@ import {
   Trash2,
   ArrowRightLeft,
   Smartphone,
-  Network
+  Network,
+  Zap,
+  FileSpreadsheet,
+  RefreshCw
 } from 'lucide-react';
 import { 
   LineChart, Line, BarChart, Bar, PieChart, Pie, Cell, 
   XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer 
 } from 'recharts';
+import SectionHeader from './SectionHeader';
 
 export default function ReportsManager() {
   const [activeTab, setActiveTab] = useState('dashboard');
@@ -144,12 +148,31 @@ export default function ReportsManager() {
 
   return (
     <div className="flex flex-col h-full bg-white rounded-lg shadow-sm border border-[#e5e5e5] overflow-hidden">
-      {/* Header */}
-      <div className="px-6 py-4 border-b border-[#e5e5e5] flex justify-between items-center bg-[#f9f9f9]">
-        <div>
-          <h1 className="text-2xl font-semibold text-[#242424]">التقارير والإحصائيات</h1>
-          <p className="text-sm text-[#616161] mt-1">رؤية شاملة لأداء جميع العمليات في البرنامج</p>
-        </div>
+      {/* Enhanced Section Header */}
+      <SectionHeader
+        sectionId="reports"
+        title="التقارير والإحصائيات"
+        description="رؤية شاملة لأداء جميع العمليات في البرنامج مع تحليلات متقدمة"
+        icon={<BarChart3 size={24} />}
+        badge={{ text: 'Analytics Pro', type: 'premium' }}
+        actions={[
+          {
+            label: 'تصدير التقرير',
+            icon: <FileSpreadsheet size={16} />,
+            onClick: () => alert('جاري تصدير التقرير...'),
+            variant: 'ghost'
+          },
+          {
+            label: 'تحديث البيانات',
+            icon: <RefreshCw size={16} />,
+            onClick: () => window.location.reload(),
+            variant: 'primary'
+          }
+        ]}
+      />
+
+      {/* Header Tabs */}
+      <div className="px-6 py-3 bg-[#f9f9f9] border-b border-[#e5e5e5] flex justify-end items-center">
         <div className="flex bg-white rounded-md border border-[#c1c1c1] p-1 overflow-x-auto max-w-[600px]">
           {[
             { id: 'dashboard', label: 'لوحة المعلومات' },

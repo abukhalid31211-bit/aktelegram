@@ -13,8 +13,11 @@ import {
   Settings2,
   X,
   CheckCircle2,
-  AlertCircle
+  AlertCircle,
+  Zap,
+  Target
 } from 'lucide-react';
+import SectionHeader from './SectionHeader';
 
 type ConditionCategory = 'activity' | 'profile' | 'advanced' | 'logic';
 
@@ -373,7 +376,31 @@ export default function SmartFilters() {
   };
 
   return (
-    <div className="flex h-full bg-[#f3f2f1] overflow-hidden gap-4">
+    <div className="flex flex-col h-full bg-white rounded-lg shadow-sm border border-[#e5e5e5] overflow-hidden">
+      {/* Enhanced Section Header */}
+      <SectionHeader
+        sectionId="filters"
+        title="الفلاتر الذكية"
+        description="نظام فلترة متقدم لاستهداف الجمهور المناسب بدقة عالية"
+        icon={<Filter size={24} />}
+        badge={{ text: 'AI Powered', type: 'premium' }}
+        actions={[
+          {
+            label: 'معاينة الفلتر',
+            icon: <Play size={16} />,
+            onClick: handlePreview,
+            variant: 'ghost'
+          },
+          {
+            label: 'حفظ الفلتر',
+            icon: <Save size={16} />,
+            onClick: handleSaveFilter,
+            variant: 'primary'
+          }
+        ]}
+      />
+      
+      <div className="flex flex-1 bg-[#f3f2f1] overflow-hidden gap-4 p-4">
       
       {/* Left Panel: Saved Filters */}
       <div className="w-1/3 min-w-[300px] max-w-[400px] bg-white rounded-lg shadow-sm border border-[#e5e5e5] flex flex-col overflow-hidden">
@@ -568,6 +595,7 @@ export default function SmartFilters() {
           </div>
 
         </div>
+      </div>
       </div>
     </div>
   );

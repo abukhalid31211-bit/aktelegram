@@ -26,8 +26,11 @@ import {
   MessageSquare,
   FileText,
   Users,
-  Settings
+  Settings,
+  Zap,
+  Sparkles
 } from 'lucide-react';
+import SectionHeader from './SectionHeader';
 
 export default function MessagesManager() {
   const [activeTab, setActiveTab] = useState<'send' | 'templates'>('send');
@@ -121,12 +124,31 @@ export default function MessagesManager() {
 
   return (
     <div className="flex flex-col h-full bg-white rounded-lg shadow-sm border border-[#e5e5e5] overflow-hidden">
-      {/* Header */}
-      <div className="px-6 py-4 border-b border-[#e5e5e5] flex justify-between items-center bg-[#f9f9f9]">
-        <div>
-          <h1 className="text-2xl font-semibold text-[#242424]">الرسائل والإرسال الجماعي</h1>
-          <p className="text-sm text-[#616161] mt-1">إرسال رسائل بشكل فردي أو جماعي مع دعم المرفقات والتخصيص</p>
-        </div>
+      {/* Enhanced Section Header */}
+      <SectionHeader
+        sectionId="messages"
+        title="الرسائل والإرسال الجماعي"
+        description="إرسال رسائل بشكل فردي أو جماعي مع دعم المرفقات والتخصيص الذكي"
+        icon={<MessageSquare size={24} />}
+        badge={{ text: 'AI Powered', type: 'premium' }}
+        actions={[
+          {
+            label: 'قوالب ذكية',
+            icon: <Sparkles size={16} />,
+            onClick: () => setActiveTab('templates'),
+            variant: 'ghost'
+          },
+          {
+            label: 'إرسال سريع',
+            icon: <Zap size={16} />,
+            onClick: handleSendNow,
+            variant: 'primary'
+          }
+        ]}
+      />
+
+      {/* Header Tabs */}
+      <div className="px-6 py-3 bg-[#f9f9f9] border-b border-[#e5e5e5] flex justify-end items-center">
         <div className="flex bg-white rounded-md border border-[#c1c1c1] p-1">
           <button 
             onClick={() => setActiveTab('send')}
