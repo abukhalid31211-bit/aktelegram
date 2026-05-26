@@ -18,8 +18,12 @@ import {
   ShieldCheck,
   UserMinus,
   UploadCloud,
-  Link as LinkIcon
+  Link as LinkIcon,
+  BarChart2,
+  Zap,
+  Globe
 } from 'lucide-react';
+import SectionHeader from './SectionHeader';
 
 export default function GroupsManager() {
   const [groups, setGroups] = useState<any[]>(() => {
@@ -94,11 +98,28 @@ export default function GroupsManager() {
 
   return (
     <div className="flex flex-col h-full bg-white rounded-lg shadow-sm border border-[#e5e5e5] overflow-hidden">
-      {/* Header */}
-      <div className="px-6 py-4 border-b border-[#e5e5e5]">
-        <h1 className="text-2xl font-semibold text-[#242424]">إدارة المجموعات</h1>
-        <p className="text-sm text-[#616161] mt-1">التحكم الكامل في جميع المجموعات المرتبطة بالحسابات</p>
-      </div>
+      {/* Enhanced Section Header */}
+      <SectionHeader
+        sectionId="groups"
+        title="إدارة المجموعات"
+        description="التحكم الكامل في جميع المجموعات المرتبطة بالحسابات - انضمام، مغادرة، تحليل"
+        icon={<UsersRound size={24} />}
+        badge={{ text: 'Smart Groups', type: 'info' }}
+        actions={[
+          {
+            label: 'تحليل المجموعات',
+            icon: <BarChart2 size={16} />,
+            onClick: () => alert('جاري تحليل المجموعات...'),
+            variant: 'ghost'
+          },
+          {
+            label: 'انضمام سريع',
+            icon: <Zap size={16} />,
+            onClick: () => setIsJoinModalOpen(true),
+            variant: 'primary'
+          }
+        ]}
+      />
 
       {/* Toolbar */}
       <div className="px-5 py-3 bg-[#f9f9f9] border-b border-[#e5e5e5] flex flex-wrap gap-2 items-center">

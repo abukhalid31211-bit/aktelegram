@@ -15,8 +15,12 @@ import {
   UploadCloud,
   FileText,
   Edit,
-  Play
+  Play,
+  Zap,
+  BarChart2,
+  Globe
 } from 'lucide-react';
+import SectionHeader from './SectionHeader';
 
 export default function ProxiesManager() {
   const [activeTab, setActiveTab] = useState<'list' | 'settings'>('list');
@@ -155,12 +159,31 @@ export default function ProxiesManager() {
 
   return (
     <div className="flex flex-col h-full bg-white rounded-lg shadow-sm border border-[#e5e5e5] overflow-hidden">
-      {/* Header */}
-      <div className="px-6 py-4 border-b border-[#e5e5e5] flex justify-between items-center bg-[#f9f9f9]">
-        <div>
-          <h1 className="text-2xl font-semibold text-[#242424]">إدارة البروكسيات</h1>
-          <p className="text-sm text-[#616161] mt-1">نظام إدارة البروكسيات المتقدم لتوفير الحماية القصوى للحسابات</p>
-        </div>
+      {/* Enhanced Section Header */}
+      <SectionHeader
+        sectionId="proxies"
+        title="إدارة البروكسيات"
+        description="نظام إدارة البروكسيات المتقدم لتوفير الحماية القصوى للحسابات"
+        icon={<Network size={24} />}
+        badge={{ text: 'Secure Shield', type: 'success' }}
+        actions={[
+          {
+            label: 'فحص الكل',
+            icon: <RefreshCw size={16} />,
+            onClick: handleCheckAll,
+            variant: 'ghost'
+          },
+          {
+            label: 'إضافة بروكسي',
+            icon: <Plus size={16} />,
+            onClick: () => setIsAddModalOpen(true),
+            variant: 'primary'
+          }
+        ]}
+      />
+
+      {/* Header Tabs */}
+      <div className="px-6 py-3 bg-[#f9f9f9] border-b border-[#e5e5e5] flex justify-end items-center">
         <div className="flex bg-white rounded-md border border-[#c1c1c1] p-1">
           <button 
             onClick={() => setActiveTab('list')}

@@ -13,8 +13,11 @@ import {
   AlertTriangle,
   CheckCircle2,
   Info,
-  Smartphone
+  Smartphone,
+  Zap,
+  Scan
 } from 'lucide-react';
+import SectionHeader from './SectionHeader';
 
 export default function SecurityManager() {
   const [activeTab, setActiveTab] = useState<'mechanisms' | 'status' | 'restrictions'>('mechanisms');
@@ -119,12 +122,31 @@ export default function SecurityManager() {
 
   return (
     <div className="flex flex-col h-full bg-white rounded-lg shadow-sm border border-[#e5e5e5] overflow-hidden">
-      {/* Header */}
-      <div className="px-6 py-4 border-b border-[#e5e5e5] flex justify-between items-center bg-[#f9f9f9]">
-        <div>
-          <h1 className="text-2xl font-semibold text-[#242424]">نظام الحماية والأمان</h1>
-          <p className="text-sm text-[#616161] mt-1">نظام حماية متعدد الطبقات يضمن أمان حساباتك واستمرارية عملك</p>
-        </div>
+      {/* Enhanced Section Header */}
+      <SectionHeader
+        sectionId="security"
+        title="نظام الحماية والأمان"
+        description="نظام حماية متعدد الطبقات يضمن أمان حساباتك واستمرارية عملك"
+        icon={<Shield size={24} />}
+        badge={{ text: protectionLevel, type: protectionScore >= 85 ? 'success' : protectionScore >= 60 ? 'warning' : 'error' }}
+        actions={[
+          {
+            label: 'فحص شامل',
+            icon: <RefreshCw size={16} />,
+            onClick: () => alert('جاري فحص جميع الحسابات...'),
+            variant: 'ghost'
+          },
+          {
+            label: 'حفظ الإعدادات',
+            icon: <Save size={16} />,
+            onClick: handleSaveSettings,
+            variant: 'primary'
+          }
+        ]}
+      />
+
+      {/* Header Tabs */}
+      <div className="px-6 py-3 bg-[#f9f9f9] border-b border-[#e5e5e5] flex justify-end items-center">
         <div className="flex bg-white rounded-md border border-[#c1c1c1] p-1">
           <button 
             onClick={() => setActiveTab('mechanisms')}
@@ -171,7 +193,7 @@ export default function SecurityManager() {
                   <input type="number" value={settings.maxPerDay} onChange={(e) => updateSetting('maxPerDay', Number(e.target.value))} className="w-full px-3 py-2 bg-white border border-[#c1c1c1] rounded-md text-sm focus:outline-none focus:border-[#0078d4]" />
                 </div>
                 <div className="space-y-2">
-                  <label className="text-sm font-medium text-[#242424]">الحد الأقصى لكل حساب</label>
+                  <label className="text-sm font-medium text-[#242424]">الحد الأقصى لكل حس��ب</label>
                   <input type="number" value={settings.maxPerAccount} onChange={(e) => updateSetting('maxPerAccount', Number(e.target.value))} className="w-full px-3 py-2 bg-white border border-[#c1c1c1] rounded-md text-sm focus:outline-none focus:border-[#0078d4]" />
                 </div>
                 <div className="space-y-2">

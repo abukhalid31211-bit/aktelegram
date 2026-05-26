@@ -16,8 +16,10 @@ import {
   RefreshCw,
   Download,
   Upload,
-  AlertTriangle
+  AlertTriangle,
+  Zap
 } from 'lucide-react';
+import SectionHeader from './SectionHeader';
 
 export default function SettingsManager() {
   const [activeTab, setActiveTab] = useState('general');
@@ -119,13 +121,28 @@ export default function SettingsManager() {
 
   return (
     <div className="flex flex-col h-full bg-white rounded-lg shadow-sm border border-[#e5e5e5] overflow-hidden">
-      {/* Header */}
-      <div className="px-6 py-4 border-b border-[#e5e5e5] flex justify-between items-center bg-[#f9f9f9]">
-        <div>
-          <h1 className="text-2xl font-semibold text-[#242424]">الإعدادات والتخصيص</h1>
-          <p className="text-sm text-[#616161] mt-1">خيارات تخصيص شاملة لتكييف البرنامج مع احتياجاتك</p>
-        </div>
-      </div>
+      {/* Enhanced Section Header */}
+      <SectionHeader
+        sectionId="settings"
+        title="الإعدادات والتخصيص"
+        description="خيارات تخصيص شاملة لتكييف البرنامج مع احتياجاتك"
+        icon={<Settings size={24} />}
+        badge={{ text: 'Full Control', type: 'info' }}
+        actions={[
+          {
+            label: 'استعادة الافتراضي',
+            icon: <RefreshCw size={16} />,
+            onClick: handleResetSettings,
+            variant: 'ghost'
+          },
+          {
+            label: 'حفظ التغييرات',
+            icon: <Save size={16} />,
+            onClick: () => alert('تم حفظ الإعدادات بنجاح'),
+            variant: 'primary'
+          }
+        ]}
+      />
 
       <div className="flex flex-1 overflow-hidden">
         {/* Sidebar Tabs */}
